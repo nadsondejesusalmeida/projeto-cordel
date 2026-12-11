@@ -33,10 +33,15 @@
 	<title>Cordel Moderno</title>
 	
 	<link rel="canonical" href="https://nadsondejesusalmeida.github.io/projeto-cordel/" />
-	<link rel="stylesheet" href="https://nadsondejesusalmeida.github.io/assets/styles/root.css" type="text/css" media="all" />
-	<link rel="stylesheet" href="https://nadsondejesusalmeida.github.io/style.css" type="text/css" media="all" />
+
+	<!-- Estilos -->
+	<link rel="stylesheet" href="/assets/styles/root.css" type="text/css" media="all" />
+	<link rel="stylesheet" href="/assets/styles/components/global-sidebar.css" type="text/css" media="all" />
+	<link rel="stylesheet" href="/assets/styles/components/global-footer.css" type="text/css" media="all" />
+	<link rel="stylesheet" href="/style.css" type="text/css" media="all" />
 	<link rel="stylesheet" href="style.css" type="text/css" media="all" />
-	<script src="https://nadsondejesusalmeida.github.io/assets/scripts/theme.js" defer></script>
+
+	<!-- Scripts -->
 	<script type="application/ld+json">
 		{
 			"@context": "https://schema.org",
@@ -48,15 +53,21 @@
 			"image": "https://nadsondejesusalmeida.github.io/assets/images/jpg/projeto-cordel.jpg"
 		}
 	</script>
+	<script src="/assets/scripts/theme.js" defer></script>
+	<script src="/assets/scripts/ui/global-sidebar.js" defer></script>
+	<script src="/assets/scripts/ui/global-footer.js" defer></script>
 </head>
 <body>
+	<header id="main-header">
+		<button type="button" id="global-sidebar-open-button"></button>
+	</header>
+	
 	<article>
 		<header>
 			<h1>Cordel Moderno</h1>
 			<p>
 				Por <a href="https://www.recantodasletras.com.br/poesias/3186743">Milton Duarte</a>
 			</p>
-			
 		</header>
 		
 		<section class="normal">
@@ -138,13 +149,8 @@
 				Deixe que Deus interprete.
 			</p>
 		</section>
-		
-		<footer>
-			<p>
-				Criado por <a href="https://github.com/nadsondejesusalmeida" hreflang="pt" target="_blank" rel="me">Nadson de Jesus Almeida</a> para o <a href="https://cursoemvideo.com" hreflang="pt" target="_blank" rel="nofollow">Curso em Vídeo</a>
-			</p>
-		</footer>
 	</article>
+	
 	<button id="theme-color-button" class="default"></button>
 </body>
 </html>
